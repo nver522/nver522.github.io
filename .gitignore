@@ -1,0 +1,5 @@
+media-src/*
+!media-src/*/
+media-src/*/*
+!media-src/*/.gitkeep
+.DS_Store

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nick Verri</title>
+  <meta name="description" content="Nick Verri's projects: a co-op Multiplayer Minesweeper with its own relay server, a 2D rigid-body physics engine in C, and a falling-sand simulation in C++.">
+  <meta name="theme-color" content="#060a13">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="data/site.js" defer></script>
+  <script src="data/projects.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- soft blue glow + faint grid behind the top of the page -->
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <!-- ========================== TABS ========================== -->
+  <div class="tabs-bar">
+    <div class="wrap">
+      <div class="tabs" role="tablist" aria-label="Sections" data-tabs hidden>
+        <button class="tab" type="button" role="tab" id="tab-about"
+                aria-controls="panel-about" aria-selected="true" data-hash="about">About</button>
+        <button class="tab" type="button" role="tab" id="tab-projects"
+                aria-controls="panel-projects" aria-selected="false" tabindex="-1" data-hash="projects">Projects</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ======================= ABOUT TAB ======================= -->
+    <section id="panel-about" class="tabpanel intro" role="tabpanel" aria-labelledby="tab-about">
+      <div class="wrap intro-grid">
+        <div class="intro-head">
+          <h1 class="hero-name">
+            <span class="hero-line"><span class="hero-anim" style="--d: 1">Nick</span></span>
+            <span class="hero-line"><span class="hero-anim" style="--d: 2">Verri</span></span>
+          </h1>
+          <!-- Filled from data/site.js → tagline. Hidden while empty. -->
+          <p class="hero-tagline hero-anim" style="--d: 3" data-tagline hidden></p>
+
+          <div class="intro-about prose hero-anim" style="--d: 3">
+            <!-- ===== ABOUT TEXT: edit the paragraphs below ===== -->
+            <p>I have a passion for computers and science. I enjoy figuring out how things work, and writing code is how I like to turn my ideas into something real.</p>
+            <p>I mainly program in C#, C and C++, and I’m most interested in backend and low-level programming.</p>
+            <!-- TODO: fill in your degree, major, minor, university and graduation year -->
+            <p>I’m currently pursuing a B.S. in Computer Engineering with a minor in Physics at Villanova University, and expect to graduate in 2030.</p>
+            <!-- ===== END ABOUT TEXT ===== -->
+          </div>
+
+          <!-- Links. Filled from data/site.js → links. Hidden while empty. -->
+          <nav class="intro-links hero-anim" style="--d: 4" aria-label="Links" data-links hidden>
+            <ul class="links-list" data-links-list></ul>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS TAB ===================== -->
+    <section id="panel-projects" class="tabpanel work" role="tabpanel" aria-labelledby="tab-projects">
+      <div class="wrap">
+        <h2 class="sr-only">Projects</h2>
+        <!-- Projects are built from data/projects.js -->
+        <div class="projects" data-projects></div>
+        <noscript>
+          <p class="noscript">This page needs JavaScript turned on to show the projects.</p>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <!-- Screenshot viewer (lightbox) -->
+  <dialog class="lightbox" data-lightbox aria-label="Screenshot viewer">
+    <div class="lightbox-inner">
+      <figure class="lightbox-figure">
+        <img class="lightbox-img" data-lightbox-img src="" alt="">
+      </figure>
+      <button class="lb-btn lb-close" type="button" data-lightbox-close aria-label="Close screenshot viewer">✕</button>
+      <button class="lb-btn lb-prev" type="button" data-lightbox-prev aria-label="Previous screenshot">←</button>
+      <button class="lb-btn lb-next" type="button" data-lightbox-next aria-label="Next screenshot">→</button>
+    </div>
+  </dialog>
+</body>
+</html>
